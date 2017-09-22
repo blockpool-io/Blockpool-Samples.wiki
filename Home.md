@@ -26,7 +26,7 @@ There are some endpoints on the BiT Wallet which are secured with API tokens. To
 
 BiT Locations ties geo location together with the blockchain. To read more [please click here...](BiT_Locations)
 
-### BiT Integrator [SECURED](BiT_Generic_Authentication) and [API SECURED](BiT_API_Authentication)
+### BiT Integrator [API SECURED](BiT_API_Authentication)
 
 BiT Integrator allows rewards to be earned via social media interactions. To read more [please click here...](BiT_Integrator)
 
