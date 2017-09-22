@@ -28,11 +28,7 @@ BiT Locations ties geo location together with the blockchain. To read more [plea
 
 ### BiT Integrator [SECURED](BiT_Generic_Authentication) and [API SECURED](BiT_API_Authentication)
 
-BiT Integrator allows rewards to be earned via social media integrations.
-
-Facebook integration requires a user to have linked their BiT User Control account with a valid Facebook account. To read more [please click here...](BiT_Integrator_Facbeook)
-
-Twitter integration does not require the user to link their account however the user does need to follow the brand twitter account you set up, and provide us with their twitter handle. To read more [please click here...](BiT_Integrator_Twitter)
+BiT Integrator allows rewards to be earned via social media interactions. To read more [please click here...](BiT_Integrator)
 
 ## Example flows
 
