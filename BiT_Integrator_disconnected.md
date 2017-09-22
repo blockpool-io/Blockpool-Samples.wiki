@@ -33,7 +33,7 @@ Response code 400
 ### Success state
 
 ```
-Response code 200
+Response code 201
 {
   ourkey: "the key we have created"
   location: "the location for sign up via my.blockpool.io"
