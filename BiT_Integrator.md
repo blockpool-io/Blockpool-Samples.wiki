@@ -2,3 +2,4 @@ BiT currently allows you to run up to ten Integrator Campaigns simultaneously. E
 
 [Signing up a user (No authentication)](BiT_Integrator_disconnected)
 
+[Signing up a user (BiT Authenticated)](BiT_Integrator_connected)
