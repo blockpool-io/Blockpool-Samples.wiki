@@ -22,7 +22,7 @@ OR
 
 {
   "seedAccount": {
-    "sourceAccount": "the master wallet BiT Account Id",
+    "sourceAccount": "the master wallet BiT Account Name",
     "amount": 10
   }
 }
@@ -40,7 +40,7 @@ The following responses are valid:
 Response code 500
 {
   success: false,
-  message: "error getting wallet from database for account { uniqueNameForThisAccount }",
+  message: "error getting wallet from database for account { bitid }",
   stack: { an error stack }
 }
 ```
@@ -48,7 +48,7 @@ Response code 500
 Response code 500
 {
   success: false,
-  message: "error creating wallet for new account { uniqueNameForThisAccount }",
+  message: "error creating wallet for new account { bitid }",
   stack: { an error stack }
 }
 ```
@@ -56,7 +56,7 @@ Response code 500
 Response code 500
 {
   success: false,
-  message: "error creating new wallet in database for { uniqueNameForThisAccount }",
+  message: "error creating new wallet in database for { bitid }",
   stack: { an error stack }
 }
 ```
@@ -251,6 +251,7 @@ PUT -> /wallet/bpl?polling=false
 
 {
   params : {
+      originAccount: an account name to originate the funds from,
       bitid: the bit user id to send funds to (adc),
       address: an adc address,
       email: a registered email for bit
@@ -263,6 +264,8 @@ PUT -> /wallet/bpl?polling=false
 query string parameter _polling_ when set to 'false' will carry out all sending of funds within the same request rather than redirecting as described below.
 
 you MUST provide either _bitid_ or _address_ or _email_ the request will be rejected
+
+if you provide _originAccount_ then we will send from that, however it must tie in with the _bitid_ provided in the auth headers. If you do not provide _originAccount_ then we will use your main account for that user
 
 #### Response
 
