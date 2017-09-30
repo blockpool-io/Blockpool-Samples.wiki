@@ -43,3 +43,9 @@ Response code 201
 You have the option of integrating BiT User Control at this point and if you do so you should follow [these instructions](BiT_User_Control_Signing_Up_A_New_User_To_A_Campaign) for the additional parameters you'll need to pass to tie it all together.
 
 Alternatively just provide the location as a hyperlink and allow users to go ahead and register themselves.
+
+If you wish you can append the user email that you are aware of to the end of the uri provided in the _location_ then add it as follows to the link:
+
+```
+?usermail={ email }
+```
