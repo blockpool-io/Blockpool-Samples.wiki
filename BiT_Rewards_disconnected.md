@@ -12,7 +12,8 @@ First of all provide us with something unique you know about this user. It could
 POST -> /bitrewards
 
 {
-   clientForeignKey: "something unique you know about the user"
+   clientForeignKey: "something unique you know about the user",
+   seedAmount: an optional number of coins to give this user when they complete signing up for your campaign
 }
 ```
 
