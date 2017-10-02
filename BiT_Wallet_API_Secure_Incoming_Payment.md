@@ -1,6 +1,8 @@
 These endpoints work off your default account.
 
-Currently we support BTC and ADC on these endpoints.
+Currently we support btc and adc on these endpoints.
+
+### Request
 
 ```
 PUT -> /wallet/external/{currency}/makepayment
@@ -9,5 +11,54 @@ PUT -> /wallet/external/{currency}/makepayment
   amount: value of expected incoming transfer
   initialCallbackUrl: the webhook on your site which we will call to when the payment hits the chain
   confirmationCallbackUrl: the webhook on your site which we will call to when the payment reaches sufficient confirmations
+}
+```
+
+### Response
+
+These are the expected responses
+
+#### Error states
+
+```
+Response code 500
+
+{
+  success: false,
+  message: "missing required attributes on payload. Must provide amount, initialCallbackUrl and confirmationCallbackUrl.",
+  stack: null
+}
+```
+
+```
+Response code 500
+
+{
+  success: false,
+  message: "something went wrong generating a new receiving address",
+  stack: null
+}
+```
+
+```
+Response code 500
+
+{
+  success: false,
+  message: "something went wrong creating the QR cod",
+  stack: null
+}
+```
+
+#### Success states
+
+```
+Response code: 200
+{
+  success: true,
+  png: result.body,
+  address: address,
+  label: { some label provided by you in setup },
+  message: { some message provided by you in setup }
 }
 ```
