@@ -11,7 +11,7 @@ For this to work you MUST have set up your API callbacks via your API page on th
 ### Request
 
 ```
-GET -> /usercontrol/facebook/login
+GET -> /usercontrol/facebook/url
 ```
 
 ### Responses
