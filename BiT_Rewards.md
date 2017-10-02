@@ -3,3 +3,5 @@ BiT currently allows you to run up to ten Rewards Campaigns simultaneously. Each
 [Signing up a user (No authentication)](BiT_Rewards_disconnected)
 
 [Signing up a user (BiT Authenticated)](BiT_Rewards_connected)
+
+[Setting up a new Pending Payment](BiT_Rewards_pending_payment)
