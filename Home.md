@@ -18,7 +18,7 @@ BiT User Control allows you to create and maintain your secure access to the res
 
 The BiT Wallet is the classic blockchain solution within BiT. To read more [please click here...](BiT_Wallet)
 
-### BiT Wallet (API Insecure endpoints)
+### BiT Wallet (API Secure endpoints)
 
 There are some endpoints on the BiT Wallet which are secured with API tokens. To read more [please click here...](BiT_Wallet_API_Insecure)
 
