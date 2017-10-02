@@ -1,4 +1,4 @@
-These endpoints work off your default account.
+These endpoints work off your default account, set up within your my.blockpool api page.
 
 Currently we support btc and adc on these endpoints.
 
