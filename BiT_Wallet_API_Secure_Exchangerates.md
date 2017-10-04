@@ -3,7 +3,7 @@ To get current exchange rates.
 ### Request
 
 ```
-GET -> /wallet/exchangerates
+GET -> /wallet/external/exchangerates
 ```
 
 ### Response
