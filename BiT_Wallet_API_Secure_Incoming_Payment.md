@@ -66,4 +66,4 @@ Response code: 200
 
 ## error callback
 
-In the case of an issue with the payment we will call the errorcallbackurl. (click for details...)[Editing BiT_Wallet_API_Secure_Incoming_Payment_Error_callback]
+In the case of an issue with the payment we will call the errorcallbackurl. [click for details...](Editing BiT_Wallet_API_Secure_Incoming_Payment_Error_callback)
