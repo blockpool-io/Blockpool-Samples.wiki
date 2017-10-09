@@ -11,6 +11,7 @@ PUT -> /wallet/external/{currency}/makepayment
   amount: value of expected incoming transfer
   initialCallbackUrl: the webhook on your site which we will call to when the payment hits the chain
   confirmationCallbackUrl: the webhook on your site which we will call to when the payment reaches sufficient confirmations
+  errorCallbackUrl: the webhook that the BiT will call in the event of an issue (click for details...)[Editing BiT_Wallet_API_Secure_Incoming_Payment_Error_callback]
 }
 ```
 
