@@ -38,7 +38,8 @@ Response code 400
 Response code 201
 {
   ourkey: "the key we have created"
-  location: "the location for sign up via my.blockpool.io"
+  initiatingLocation: "the location for sign up via my.blockpool.io which does NOT trigger any rewards",
+  activatingLocation: "the location for sign up via my.blockpool.io which DOES trigger any rewards"
 }
 ```
 
