@@ -8,6 +8,8 @@ Each individual who is going to be able to earn from your campaign will need to 
 
 First of all provide us with something unique you know about this user. It could be your own user identity key or an email address; we will only use it for this limited sign up process and will remove it completely once the sign up process is complete, or after a certain amount of time. You will also be able to manage the information we store about your users via your BiT Rewards dashboard.
 
+In the case that the clientForeignKey has been used before you will receive the same "ourkey" id each time.
+
 ```
 POST -> /bitrewards
 
