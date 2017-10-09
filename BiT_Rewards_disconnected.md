@@ -52,3 +52,15 @@ If you wish you can append the user email that you are aware of to the end of th
 ```
 ?usermail={ email }
 ```
+
+### Activating the user
+
+If your user clicks the link _initiatingLocation_ they will not receive any seed rewards, nor will they be able to take advantage of any further rewards you may have set up on your campaign.
+
+If you then want to enable seed rewards / other rewards you will need to call the following endpoint, making use of _ourkey_ returned above.
+
+```
+PUT -> /bitrewards/activate/:ourkey
+```
+
+This will enable the rewards API for the user referred to by that key.
