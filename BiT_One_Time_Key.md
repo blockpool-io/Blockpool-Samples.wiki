@@ -21,6 +21,11 @@ oneTimeKey : {
 }
 ```
 
-The numbers are always between one and one hundred, and the four main mathematical functions are available.
+The numbers are always between one and one hundred, and the four operands are:
+
+- add
+- subtract
+- multiply
+- combine
 
 The key has a very short expiry time (currently set to two minutes)
