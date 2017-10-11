@@ -15,7 +15,7 @@ We currently support ADC, BPL, BTC. the contracts are identical just swap in _ad
 
 [Get balance for an account](BiT_Wallet_Secure_Endpoints_Balance)
 
-[Generate one time key for wallet actions](BiT_Wallet_Secure_Endpoints_OneTimeKey);
+[Generate one time key for wallet actions](BiT_Wallet_Secure_Endpoints_OneTimeKey)
 
 [Send funds from one wallet to another](BiT_Wallet_Secure_Endpoints_Send_Funds)
 
