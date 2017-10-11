@@ -1,5 +1,7 @@
 ### Send coins from one wallet to another [SECURED](BiT_Generic_Authentication) and [One Time Key Secured](BiT_One_Time_Key)
 
+See [this page](BiT_Wallet_Secure_Endpoints_OneTimeKey) for the one time key end points
+
 _uses the authentication information provided for the bit user control authentication_
 
 The initial stage of BiT caches based on interactions between two account. So between Account 1 and Account 2 and **separately** between Account 1 and Account 3.
@@ -20,14 +22,18 @@ PUT -> /wallet/adc?polling=false
 PUT -> /wallet/bpl?polling=false
 
 {
-  params : {
+  "params" : {
       originAccount: an account name to originate the funds from,
       bitid: the bit user id to send funds to (adc),
       address: an adc address,
       email: a registered email for bit
     },
   "amount": "20",
-  "comment": "some comment you want stored"
+  "comment": "some comment you want stored",
+  "onetimekey": {
+    "keyId": your reference to the one time key generated,
+    "keyValue" : the value your user provides for the one time key solution
+  }
 }
 ```
 
