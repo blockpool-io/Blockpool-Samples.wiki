@@ -1,4 +1,4 @@
-### Send coins from one wallet to another [SECURED](BiT_Generic_Authentication)
+### Send coins from one wallet to another [SECURED](BiT_Generic_Authentication) and [One Time Key Secured](BiT_One_Time_Key)
 
 _uses the authentication information provided for the bit user control authentication_
 
