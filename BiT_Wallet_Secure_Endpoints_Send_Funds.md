@@ -1,4 +1,4 @@
-### Send coins from one wallet to another within ADC [SECURED](BiT_Generic_Authentication)
+### Send coins from one wallet to another [SECURED](BiT_Generic_Authentication)
 
 _uses the authentication information provided for the bit user control authentication_
 
