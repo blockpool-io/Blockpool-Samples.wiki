@@ -12,4 +12,15 @@ For example:
 
 You will need to provide the result of the basic mathematical equation there in the request that is secured by one time key, along with the keyId returned when you request the key.
 
+### One Time Key Snippet
+
+```
+oneTimeKey : {
+  keyId: keyId from your request,
+  result: user input
+}
+```
+
 The numbers are always between one and one hundred, and the four main mathematical functions are available.
+
+The key has a very short expiry time (currently set to two minutes)
