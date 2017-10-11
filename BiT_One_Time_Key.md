@@ -5,7 +5,9 @@ For this purpose, for those endpoints secured with a One Time Key, you will need
 For example:
 
 *number one*: 5
+
 *number two*: 3
+
 *operand*: multiply
 
 You will need to provide the result of the basic mathematical equation there in the request that is secured by one time key, along with the keyId returned when you request the key.
