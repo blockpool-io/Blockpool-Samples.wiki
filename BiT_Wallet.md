@@ -2,6 +2,25 @@
 
 Blockchain has traditionally been all about coins and BiT Wallet provides the interface to get the most out of this element of the blockchain.
 
-The BiT Wallet is split into two areas at present.
+## Contract
 
-[Secure Endpoints](BiT_Wallet_Secure_Endpoints)
+*ALL* of the end points marked [SECURED](BiT_Generic_Authentication) are behind BiT User Control and require the following headers to be set:
+
+- authtoken : this is the token provided on log in via _BiT User Control_
+- authuser :  this is the username used to authenticate via _BiT User Control_
+
+We currently support ADC, BPL, BTC. the contracts are identical just swap in _adc_ or _bpl_or _btc_ to the uri where relevant.
+
+### Endpoints:
+
+[Create a new wallet](BiT_Wallet_Secure_Endpoints_Create)
+
+[Get all addresses for an account](BiT_Wallet_Secure_Endpoints_All_Addresses)
+
+[Get balance for an account](BiT_Wallet_Secure_Endpoints_Balance)
+
+[Generate one time key for wallet actions](BiT_Wallet_Secure_Endpoints_OneTimeKey)
+
+[Send funds from one wallet to another](BiT_Wallet_Secure_Endpoints_Send_Funds)
+
+[Polling for state of sent funds](BiT_Wallet_Secure_Endpoints_Polling)
