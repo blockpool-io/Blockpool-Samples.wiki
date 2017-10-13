@@ -58,7 +58,7 @@ Response code : 200
     ]
 }
 ```
-If a log in is successful then you will recieve the token back. This should be passed in the header for all authenticated requests to the BiT.
+If a log in is successful then you will recieve the token back. This should be passed in the header for all authenticated requests to the BiT. ([SECURED](BiT_Generic_Authentication))
 
 We have also exposed an endpoint to allow you to authenticate within your own app via a call to the BiT.
 
