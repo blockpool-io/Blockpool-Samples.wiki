@@ -4,7 +4,7 @@ Blockchain has traditionally been all about coins and BiT Wallet provides the in
 
 ## Contract
 
-*ALL* of the end points marked [SECURED](BiT_Generic_Authentication) are behind BiT User Control and require the following headers to be set:
+*ALL* of the end points are behind BiT User Control and require the following headers to be set:
 
 - authtoken : this is the token provided on log in via _BiT User Control_
 - authuser :  this is the username used to authenticate via _BiT User Control_
