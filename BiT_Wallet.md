@@ -5,5 +5,3 @@ Blockchain has traditionally been all about coins and BiT Wallet provides the in
 The BiT Wallet is split into two areas at present.
 
 [Secure Endpoints](BiT_Wallet_Secure_Endpoints)
-
-[Insecure Endpoints](BiT_Wallet_Insecure_Endpoints)
