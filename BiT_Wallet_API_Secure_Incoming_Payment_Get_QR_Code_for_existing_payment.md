@@ -28,3 +28,13 @@ Response Code 500
 
 #### Success states
 
+```
+Response code: 200
+{
+  success: true,
+  png: result.body,
+  address: address,
+  label: { some label provided by you in setup },
+  message: { some message provided by you in setup }
+}
+```
