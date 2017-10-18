@@ -8,7 +8,9 @@ Currently we support btc and adc on these endpoints.
 PUT -> /wallet/external/{currency}/makepayment
 
 {
-  amount: value of expected incoming transfer
+  amount: value of expected incoming transfer,
+  brandLabel : optional label to embed in QR code to display on transaction explorer,
+  brandMessage : optional message to embed in QR code to display on transaction explorer,
   initialCallbackUrl: the webhook on your site which we will call to when the payment hits the chain
   confirmationCallbackUrl: the webhook on your site which we will call to when the payment reaches sufficient confirmations
   errorCallbackUrl: the webhook that the BiT will call in the event of an error
