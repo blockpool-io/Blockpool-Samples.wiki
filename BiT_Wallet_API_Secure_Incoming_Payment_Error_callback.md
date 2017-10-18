@@ -15,4 +15,4 @@ In the case that an expected payment enters an error state we will POST back to 
 }
 ```
 
-*note* the _receivedAmount_ increments so it reflects the current received balance for this payment.
+**note** the _receivedAmount_ increments so it reflects the current received balance for this payment.
