@@ -7,12 +7,9 @@ In the case that an expected payment enters an error state we will POST back to 
   success: false,
   errorType: 'underpayment',
   message: "Received :x and expected :y. Please send :z to :originalSingleUseAddress to complete the sale.",
-  png: result,
-  address: address,
-  brandLabel: "brand defined label",
-  brandMessage: "brand defined message",
   receivedAmount: number with received value,
-  expectedAmount: number with expected value
+  expectedAmount: number with expected value,
+  transactionId: unique key to use to request a new QR code for payment of balance
 }
 ```
 
