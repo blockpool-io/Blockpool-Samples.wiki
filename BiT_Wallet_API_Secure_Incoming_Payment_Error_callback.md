@@ -2,7 +2,7 @@ In the case that an expected payment enters an error state we will POST back to 
 
 ### Response
 
-``
+```
 {
   success: false,
   message: "Received :x and expected :y. Please send :z to :originalSingleUseAddress to complete the sale.",
