@@ -9,7 +9,7 @@ Blockchain has traditionally been all about coins and BiT Wallet provides the in
 - authtoken : this is the token provided on log in via _BiT User Control_
 - authuser :  this is the username used to authenticate via _BiT User Control_
 
-We currently support ADC, BPL, BTC. the contracts are identical just swap in _adc_ or _bpl_or _btc_ to the uri where relevant.
+To see the matrix of supported currencies and what works for each, please [click here](BiT_Wallet_Currency_Matrix)
 
 ### Endpoints:
 
