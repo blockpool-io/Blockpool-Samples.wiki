@@ -9,6 +9,7 @@ In the case that an expected payment enters an error state we will POST back to 
   message: "Received :x and expected :y. Please send :z to :originalSingleUseAddress to complete the sale.",
   receivedAmount: number with received value,
   expectedAmount: number with expected value,
+  remainingAmount: number with remaining balance,
   transactionId: unique key to use to request a new QR code for payment of balance
 }
 ```
