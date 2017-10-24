@@ -61,7 +61,12 @@ If your user clicks the link _initiatingLocation_ they will not receive any seed
 If you then want to enable seed rewards / other rewards you will need to call the following endpoint, making use of _ourkey_ returned above.
 
 ```
-PUT -> /bitrewards/activate/:ourkey
+PUT -> /bitrewards/activate
+
+{
+  referrerId: ourKey,
+  clientForeignKey: the same key as provided on initiate for this client
+}
 ```
 
 This will enable the rewards API for the user referred to by that key.
