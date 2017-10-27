@@ -4,7 +4,7 @@ Your UI should offer the choice of registering both with email address and passw
 
 We specifically use the email address a user provides to automatically link together disparate federated log ins, and we do not collect email addresses from any federated log in provider, so it is important to allow the user to provide whatever email address they provide. Pre-filling the form with an email address your system is aware of is acceptable but it is always recommended to highlight the option to change this for BiT registration.
 
-If a user has already registered with the email address they provide then the system will request authentication with that original method before allowing Facebook authentication to be added to the account. Please read on for all options.
+If a user has already registered with the email address they provide then the system will refuse the registration request and prompt for the already extant authentication. You should also offer a "remind me" method to send a prompt email to the registered address with details of their existing authentication settings.
 
 ## Brand new user path
 
@@ -15,8 +15,7 @@ If a user has already registered with the email address they provide then the sy
 ```
 POST -> /usercontrol/facebook
 {
-  "email": "user's email address,
-  password: "provided optionally if you are associating an existing account within BiT"
+  "email": "user's email address
 }
 ```
 
@@ -60,20 +59,24 @@ This _409_ will be returned if the user has a pending BiT registration with no o
 Response code : 401
 {
     success: false,
-    message: "You already have password authentication set up for BiT on this email address",
-    stack: null
+            message: "You already have password authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
  }
 ```
 
-This _401_ will be returned if the user already has a BiT account set up with password authentication. You should prompt the user for a password (and also allow for the forgotten password process). You can call back to the same endpoint, providing the password this time.
+```
+Response code : 401
+{
+    success: false,
+            message: "You already have federated authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
+ }
+```
 
 ```
 Response code : 401
 {
     success: false,
     message: "You already have facebook authentication set up for BiT on this email address",
-    location: The location you can redirect to if you wish to seamlessly log the person in,
-    stack: null
+    location: The location you can redirect to if you wish to seamlessly log the person in
  }
 ```
 
@@ -104,48 +107,3 @@ Once you have the 201, redirect your UI to that URI; this is the Facebook authen
 Facebook will then communicate with the BiT and you will receive the POST as described above.
 
 As we always confirm a new user email address at this point the user needs to check their  email to confirm they have given a valid contact detail. You can control by providing the _emailCallBackUrl_ when you first trigger the registration process. If you choose to do this then you must make a call as follows from your own code. Otherwise the UI will be pointed to the BiT Microsite for confirmation.
-
-
-### Confirming User Email
-
-#### Request
-
-```
-PUT -> /usercontrol/confirm/{hash}
-```
-
-The {hash} will be provided to you as the final parameter in the call to your uri, in the same structure as this call.
-
-#### Response
-
-The following responses are valid
-
-##### Error states
-
-```
-Response code : 404
-{
-    success: false,
-    message: "this user does not exist",
-    stack: null
-}
-```
-
-```
-Response code : 500
-{
-    success: false,
-    message: "Failed confirming user",
-    stack: { an error stack }
-}
-```
-
-##### Success states
-
-```
-Response code : 200
-{
-  "success": true,
-  "message": "User can now log in"
-}
-```
