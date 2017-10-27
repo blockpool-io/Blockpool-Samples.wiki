@@ -17,8 +17,8 @@ BiT User Control wraps up all authentication and authorisation within the BiT. Y
 ### Logging in
 
 - [Password Authentication](BiT_User_Control_logging_in_password)
-- [Facebook Authentication](BiT_User_Control_authentication_end_points)
-- [Twitter Authentication](BiT_User_Control_authentication_end_points)
+- [Facebook Authentication](BiT_User_Control_logging_in_facebook)
+- [Twitter Authentication](BiT_User_Control_logging_in_twitter)
 
 ### Logging out
 
