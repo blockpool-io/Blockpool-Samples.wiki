@@ -82,6 +82,16 @@ Response code : 500
 ###### Success states
 
 ```
+Response code : 200
+{
+  "success": true,
+  "message": "You already have facebook authentication set up on this email address",
+  "location": "the same as the location header"
+}
+Header "location" set with redirect uri
+```
+
+```
 Response code : 201
 {
   "success": true,
