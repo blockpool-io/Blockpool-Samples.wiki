@@ -20,6 +20,10 @@ BiT User Control wraps up all authentication and authorisation within the BiT. Y
 - [Facebook Authentication](BiT_User_Control_authentication_end_points)
 - [Twitter Authentication](BiT_User_Control_authentication_end_points)
 
+### Logging out
+
+- [All authentication providers](BiT_User_Control_logging_out)
+
 [Managing a user](BiT_User_Control_managing_a_user)
 
 [Authentication end points](BiT_User_Control_authentication_end_points)
