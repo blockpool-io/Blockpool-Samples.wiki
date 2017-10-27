@@ -4,7 +4,11 @@ BiT User Control wraps up all authentication and authorisation within the BiT. Y
 
 ## Contract
 
-[Setting up a new user](BiT_User_Control_new_user)
+### Setting up a new user
+
+- [Password Authentication](BiT_User_Control_new_user_password_auth)
+- [Facebook Authentication](BiT_User_Control_new_user)
+- [Twitter Authentication](BiT_User_Control_new_user)
 
 [Managing a user](BiT_User_Control_managing_a_user)
 
