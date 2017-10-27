@@ -20,6 +20,10 @@ BiT User Control wraps up all authentication and authorisation within the BiT. Y
 - [Facebook Authentication](BiT_User_Control_logging_in_facebook)
 - [Twitter Authentication](BiT_User_Control_logging_in_twitter)
 
+### Check Log in
+
+- [Federated logins](BiT_User_Control_check_login)
+
 ### Logging out
 
 - [All authentication providers](BiT_User_Control_logging_out)
