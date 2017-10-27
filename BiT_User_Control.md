@@ -22,7 +22,7 @@ BiT User Control wraps up all authentication and authorisation within the BiT. Y
 
 ### Check Log in
 
-- [Federated logins](BiT_User_Control_check_login)
+- [All Federated logins](BiT_User_Control_check_login)
 
 ### Logging out
 
