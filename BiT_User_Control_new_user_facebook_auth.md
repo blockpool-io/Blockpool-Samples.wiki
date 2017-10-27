@@ -19,16 +19,6 @@ POST -> /usercontrol/facebook
 }
 ```
 
-_callbackurl_ needs to be a POST endpoint set up to accept the following payload
-
-```
-Response code : 201
-{
-  "success": true,
-  message: "User created. Email sent to user for confirmation"
-}
-```
-
 #### Response
 
 The following responses are valid:
@@ -52,8 +42,6 @@ Response code : 409
     stack: null
  }
 ```
-
-This _409_ will be returned if the user has a pending BiT registration with no other authentications provided
 
 ```
 Response code : 401
