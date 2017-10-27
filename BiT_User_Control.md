@@ -31,11 +31,3 @@ BiT User Control wraps up all authentication and authorisation within the BiT. Y
 [Managing a user](BiT_User_Control_managing_a_user)
 
 [Authentication end points](BiT_User_Control_authentication_end_points)
-
-## Facebook integration
-
-This is a simple process for a 3rd party to add to their application. The following pages will lead you through the steps required.
-
-[When a user first registers on your page](BiT_User_Control_RegisterWithFacebook)
-
-[Logging in with facebook](BiT_User_Control_LogInWithFacebook)
