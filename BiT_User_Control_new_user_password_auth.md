@@ -63,8 +63,9 @@ Response code : 409
 ```
 
 ```
+Response code : 401
 {
-    statusCode: 401,
+    success: false,
     message: "You already have federated authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
 }
 ```
