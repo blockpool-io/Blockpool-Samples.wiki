@@ -62,20 +62,7 @@ If a log in is successful then you will recieve the token back. This should be p
 
 We have also exposed an endpoint to allow you to authenticate within your own app via a call to the BiT.
 
-### Log out
 
-#### Request
-```
-PUT -> /usercontrol/logout
-
-{
-	"username": "uniqueNameForThisAccount"
-}
-```
-
-#### Response
-
-There is no response defined. In the future may send a summary of activity during this user session.
 
 ### Validate token
 
