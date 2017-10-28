@@ -104,4 +104,4 @@ Once you have the 201, redirect your UI to that URI; this is the Facebook authen
 
 Facebook will then communicate with the BiT and you will receive the POST as described above.
 
-As we always confirm a new user email address at this point the user needs to check their  email to confirm they have given a valid contact detail. You can control by providing the _emailCallBackUrl_ when you first trigger the registration process. If you choose to do this then you must make a call as follows from your own code. Otherwise the UI will be pointed to the BiT Microsite for confirmation.
+If the user confirms via Facebook then the user will automatically be logged in. We also send a confirmation email as certain functions are blocked until we have confirmed the user's contact details.
