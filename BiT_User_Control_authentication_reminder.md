@@ -26,3 +26,16 @@ Response Code : 200
 }
 ```
 
+### Example email
+
+```
+Some one has just requested a reminder email from myBlockpool using this email address.
+
+If this was not requested by you then please do not worry; we have not given any indication that this email is associated with the website.
+
+The authentication methods you have set up are as follows:
+
+- Password Authentication
+
+If you have forgotten your password please click here to carry out our forgotten password process.
+```
