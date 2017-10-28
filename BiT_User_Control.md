@@ -30,4 +30,5 @@ BiT User Control wraps up all authentication and authorisation within the BiT. Y
 
 ### User Management
 
+- [Authentication Reminder](BiT_User_Control_authentication_reminder)
 - [Managing a user](BiT_User_Control_managing_a_user)
