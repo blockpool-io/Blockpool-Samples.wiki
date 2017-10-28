@@ -6,3 +6,23 @@ When you PUT to this end point you will always wait at least four seconds for a 
 
 ### Request
 
+```
+PUT -> /usercontrol/remind
+
+{
+  "email": "email to remind for",
+  "yourReference": "the name of your site which you want to appear in the email"
+}
+```
+
+### Response
+
+```
+Response Code : 200
+
+{
+  "success": true,
+  "message": "An email has possibly been sent"
+}
+```
+
