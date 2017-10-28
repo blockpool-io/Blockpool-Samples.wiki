@@ -84,3 +84,5 @@ Response code : 200
 ```
 
 If a user registers for an account with the same email but a different password then the "invalid password" response from the log in process will be returned.
+
+On successful registration we also send a confirmation email as certain functions are blocked until we have confirmed the user's contact details.
