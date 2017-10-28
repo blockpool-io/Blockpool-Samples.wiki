@@ -73,16 +73,6 @@ Response code : 401
 ##### Success
 
 ```
-Response code : 201
-{
-    success: true,
-    message: "User created. Email sent to user for confirmation"
-}
-```
-
-If the user has already set up an account on BiT using the exactly same username and password then the response can be as follows. Error responses are identical for the user log in process.
-
-```
 Response code : 200
 {
    success: true,
@@ -92,3 +82,5 @@ Response code : 200
    roles: [roles set up for this user]
 }
 ```
+
+If a user registers for an account with the same email but a different password then the "invalid password" response from the log in process will be returned.
