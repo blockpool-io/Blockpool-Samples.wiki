@@ -228,7 +228,10 @@ Response code 500
 ```
 Response code 200
 {
-  success : true
+  success : true,
+  {
+    "transactionConfirmation" : the transaction confirmation code from the chain
+  }
 }
 ```
 
@@ -237,6 +240,9 @@ Response code 200
 ```
 Response code 202
 {
-  success : true
+  success : true,
+  {
+    "transactionConfirmation" : the transaction confirmation code from the chain
+  }
 }
 ```
