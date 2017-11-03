@@ -23,4 +23,4 @@ To see the matrix of supported currencies and what works for each, please [click
 
 [Send funds from one wallet to another](BiT_Wallet_Secure_Endpoints_Send_Funds)
 
-[Polling for state of sent funds](BiT_Wallet_Secure_Endpoints_Polling)
+[Polling for state of sent funds](BiT_Wallet_Secure_Endpoints_Polling) *currently disabled*
