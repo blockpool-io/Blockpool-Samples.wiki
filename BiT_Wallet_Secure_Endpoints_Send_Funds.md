@@ -242,7 +242,9 @@ Response code 202
 {
   success : true,
   {
-    "transactionConfirmation" : the transaction confirmation code from the chain
+    "result" : {
+       "transactionConfirmation" : the transaction confirmation code from the chain
+    }
   }
 }
 ```
