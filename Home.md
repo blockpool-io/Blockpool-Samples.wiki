@@ -35,16 +35,3 @@ BiT Rewards allows rewards to be earned via social media interactions. To read m
 This section contains advice to help people get the system running locally, and make use of all the power of the BiT while developing.
 
 [How to test BiT Wallet secured endpoints in POSTMAN](BiT_Examples_Combining_User_Control_With_Wallet)
-
-## Development hints
-
-### Git branch strategy
-
-Our strategy for branching is simple:
-
-master -> code that is currently live
-integration -> code that is on the integration environment for external testing
-development -> the latest bleeding edge code
-{feature} -> we also work in feature branches for specific development, branched from latest pull of development
-
-There may be more branches added in the future. This is it for now
