@@ -10,8 +10,7 @@ When you PUT to this end point you will always wait at least four seconds for a 
 PUT -> /usercontrol/remind
 
 {
-  "email": "email to remind for",
-  "yourReference": "the name of your site which you want to appear in the email"
+  "email": "email to remind for"
 }
 ```
 
