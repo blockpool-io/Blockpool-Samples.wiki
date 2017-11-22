@@ -14,6 +14,9 @@ The plugins marked [SECURED](BiT_Generic_Authentication) below have some generic
 
 BiT User Control allows you to create and maintain your secure access to the rest of the BiT. To read more [please click here...](BiT_User_Control)
 
+### BiT Wallet Utilities
+Most of BiT Wallet requires an API key to access, however these end points are available to all. To read more [please click here...](BiT_Wallet_Utilities)
+
 ### BiT Wallet [SECURED](BiT_Generic_Authentication)
 
 The BiT Wallet is the classic blockchain solution within BiT. To read more [please click here...](BiT_Wallet)
