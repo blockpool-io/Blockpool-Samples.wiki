@@ -2,11 +2,7 @@
 
 #### Request
 ```
-PUT -> /usercontrol/logout
-
-{
-	"username": "uniqueNameForThisAccount"
-}
+DELETE -> /usercontrol/logout
 ```
 
 #### Response
