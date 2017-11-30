@@ -39,6 +39,14 @@ Response code : 404
 }
 ```
 ```
+Response code : 403
+{
+    success: false,
+    message: "Password Expired",
+    stack: null
+}
+```
+```
 Response code : 400
 {
     success: false,
