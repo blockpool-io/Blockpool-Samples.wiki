@@ -5,8 +5,8 @@
 This will create a new wallet for the authenticated user. If a wallet has already been created for the user it will just return the existing wallet information
 
 ```
-POST -> /wallet/adc?polling=false
-POST -> /wallet/bpl?polling=false
+POST -> /wallet/adc
+POST -> /wallet/bpl
 { }
 
 OR
@@ -18,8 +18,6 @@ OR
   }
 }
 ```
-
-- query string parameter _polling_ when set to 'false' will carry out all sending of funds within the same request rather than redirecting as described below.
 
 #### Response
 
@@ -68,16 +66,6 @@ Response code 201
 If the wallet is pre-existing:
 ```
 Response code 200
-{
-  "succcess": true,
-  "addresses": [ "the address created for the wallet" ]
-}
-```
-
-If you requested a _seedAccount_ with _polling_ set to true:
-```
-Header -> location : the url to poll for the result
-Response code 202
 {
   "succcess": true,
   "addresses": [ "the address created for the wallet" ]
