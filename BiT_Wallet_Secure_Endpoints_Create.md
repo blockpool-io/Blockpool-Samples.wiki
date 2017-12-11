@@ -71,3 +71,12 @@ Response code 200
   "addresses": [ "the address created for the wallet" ]
 }
 ```
+
+If you requested a _seedAccount_:
+```
+Header -> location : the url to poll for the result
+Response code 202
+{
+  "succcess": true,
+  "addresses": [ "the address created for the wallet" ]
+}
