@@ -31,3 +31,35 @@ Response code 500
   "supply": 'the current supply of BPL'
 }
 ```
+
+### Exchange Rates
+
+#### Request
+
+```
+GET -> /wallet/utilities/exchangerates
+```
+
+#### Response
+
+The following responses are valid:
+
+##### Error states
+
+```
+Response code 500
+{
+  success: false,
+  message: "Something went wrong getting exchange rates",
+  stack: { an error stack }
+}
+```
+
+##### Success
+
+```
+{
+  "success": true,
+  "rates": [ an array of exchange rates for all BiT supported currencies ]
+}
+```
