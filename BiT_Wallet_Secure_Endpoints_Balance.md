@@ -24,7 +24,7 @@ POST -> /wallet/bpl/balance
 
 {
 params : {
-      bitid: the bit user id to send funds to (adc),
+      bitid: the bit user id to get the balance for,
       address: an adc address,
       email: a registered email for bit
     }
