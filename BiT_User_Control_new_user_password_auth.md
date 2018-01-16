@@ -1,4 +1,4 @@
-# Register a new user using password authentication
+# Register a new user with password authentication
 
 Within this page are all the requests you need to create a new user for BiT User Control.
 
