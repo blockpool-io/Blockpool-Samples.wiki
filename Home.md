@@ -1,10 +1,10 @@
-# Welcome to the BiT wiki!
+# BiT API
 
-Within these pages we will describe how to work with and implement BiT within your application.
+BiT (Blockpool Integration Technology) is a simple to use ReSTful API which provides easy access to various plugs provided by Blockpool.
 
-We now support versioning of the API. Our pattern will be; when we release a new major version of BiT we will mark any endpoints in the old contract that have been removed as "Deprecated" and will add a Deprecation-Warning header, with a relevant message. We will also publish a list on these docs of all endpoints that will be removed in the documents for the old version and will mark them as Deprecated in their relevant documentation. We will provide plenty of warning via these pages when our support for an old version is removed.
+## Versioning
 
-The BiT consists of the following plugins. Please click through to discover the contract.
+BiT is version controlled. The current version is V1. For information on how our versioning works [please click here...](BiT_Versioning)
 
 ## Authentication
 
