@@ -1,16 +1,12 @@
-# Allowing a user to register using Facebook for their Authentication
+# Register a new user with Facebook authentication
 
 Your UI should offer the choice of registering both with email address and password, or email address and Facebook Login.
 
 We specifically use the email address a user provides to automatically link together disparate federated log ins, and we do not collect email addresses from any federated log in provider, so it is important to allow the user to provide whatever email address they provide. Pre-filling the form with an email address your system is aware of is acceptable but it is always recommended to highlight the option to change this for BiT registration.
 
-If a user has already registered with the email address they provide then the system will refuse the registration request and prompt for the already extant authentication. You should also offer a "remind me" method to send a prompt email to the registered address with details of their existing authentication settings.
+If an email address is already registered with BiT, with a different authentication method, it will be rejected. 
 
-## Brand new user path
-
-### Set up registration request
-
-#### Request
+## Request
 
 ```
 POST -> /usercontrol/facebook
@@ -19,67 +15,29 @@ POST -> /usercontrol/facebook
 }
 ```
 
-#### Response
+### Error Responses codes
 
-The following responses are valid:
+#### 400
 
-###### Error states
+- you must provide an email address
+- the system could not complete your request
 
-```
-Response code : 400
-{
-    success: false,
-    message: "you must provide an email address",
-    stack: null
- }
-```
+#### 401
 
-```
-Response code : 409
-{
-    success: false,
-    message: "email already taken",
-    stack: null
- }
-```
+- you already have password authentication set up on this email address. To add a password please log in using your existing credentials
+- you already have federated authentication set up on this email address. To add a faccbook account please log in using your existing credentials
 
-```
-Response code : 401
-{
-    success: false,
-            message: "You already have password authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
- }
-```
+#### 409
 
-```
-Response code : 401
-{
-    success: false,
-            message: "You already have federated authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
- }
-```
+- email is already taken
 
-```
-Response code : 401
-{
-    success: false,
-    message: "You already have facebook authentication set up for BiT on this email address",
-    location: The location you can redirect to if you wish to seamlessly log the person in
- }
-```
+#### 500
 
-This _401_ will be returned if the user already has a BiT account set up with facebook authentication. It contains location information (in both a headers['location'] and in the location property on the response) which you can use to redirect to if you want to seamlessly log the user in.
+- an error occured
+- failed creating new user
 
-```
-Response code : 500
-{
-    success: false,
-    message: "an error occurred",
-    stack: { an error stack }
- }
-```
 
-###### Success states
+### Success
 
 ```
 Response code : 200
@@ -102,6 +60,6 @@ Header "location" set with redirect uri
 
 Once you have the 201, redirect your UI to that URI; this is the Facebook authentication page which is provided by them for this purpose.
 
-Facebook will then communicate with the BiT and you will receive the POST as described above.
+Facebook will then communicate with the BiT and the system will redirect back to the correct Url as set up in your BiT User Control Api Key Setup Page.
 
 If the user confirms via Facebook then the user will automatically be logged in. We also send a confirmation email as certain functions are blocked until we have confirmed the user's contact details.
