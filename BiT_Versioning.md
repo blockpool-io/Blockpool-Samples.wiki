@@ -2,9 +2,7 @@
 
 As BiT grows there will be breaking changes at some point. We aim to keep these changes to an absolute minimum.
 
-You can discover the currently supported versions for BiT at the following route:
-
-[Click here](https://bit.blockpool.io/versions)
+[Click here to view the currently supported version of BiT](https://bit.blockpool.io/versions)
 
 You can address a specific version by adding the version number to the url. If you leave the version number out you will always use the latest version.
 
