@@ -1,6 +1,4 @@
-# Generic Authentication Responses
-
-## Contract
+# Generic Authentication
 
 All secured endpoints require the following header fields to be set:
 
