@@ -48,6 +48,8 @@ POST -> /usercontrol
 
 ### Success
 
+The user is automatically logged in
+
 ```
 Response code : 200
 {
