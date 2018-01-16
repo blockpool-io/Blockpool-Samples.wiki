@@ -14,6 +14,7 @@ To see the matrix of supported currencies and what works for each, please [click
 ### Endpoints:
 
 [Create a new wallet](BiT_Wallet_Secure_Endpoints_Create)
+[Create a new wallet](BiT_Wallet_Secure_Endpoints_Create_Silo)
 
 [Get all addresses for an account](BiT_Wallet_Secure_Endpoints_All_Addresses)
 
