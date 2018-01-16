@@ -20,3 +20,12 @@ APIKeys are maintained via log in to myBlockpool and you will need to contact Bl
 - invalid api key - apikey missing required metadata 'successfulRegistrationCallbackUrl'
 - invalid api key - apikey missing required metadata 'successfulFederatedLoginCallbackUrl'
 - invalid api key - apikey missing required metadata 'failedFederatedLoginCallbackUrl'
+
+### Error Response Object
+
+```
+{
+   success: false,
+   message: 'message'
+}
+```
