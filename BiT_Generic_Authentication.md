@@ -13,3 +13,12 @@ As this is a generic process that ALL secured endpoints go through there is no s
 
 - auth token missing from header
 - invalid access token
+
+### Error Response Object
+
+```
+{
+   success: false,
+   message: 'message'
+}
+```
