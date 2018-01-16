@@ -10,4 +10,4 @@ Below is a matrix of the currencies within BiT and the elements each currency cu
 
 You can query BiT by calling the following Url:
 
-htttps://bit.blockpool.io/wallet/utilites/supportedcoins
+[htttps://bit.blockpool.io/wallet/utilites/supportedcoins](htttps://bit.blockpool.io/wallet/utilites/supportedcoins)
