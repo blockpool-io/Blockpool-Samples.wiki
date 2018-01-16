@@ -1,3 +1,7 @@
-Almost all of our endpoints are secured by an apikey, accessible from within the api section of my.blockpool.io. You must provide the relevant key for the service otherwise your requests will be rejected. For example an api key for BiT Wallet will not authenticate a BiT User Control request.
+# API Key Secured
 
-The api key must be provided in the request headers using the key _apikey_.
+All API secured endpoints require the following header field to be set:
+
+- apiKey : the valid api key for the service you are attempting to use.
+
+APIKeys are maintained via log in to myBlockpool and you will need to contact Blockpool to enable APIs for your user.
