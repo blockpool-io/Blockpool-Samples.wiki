@@ -1,8 +1,8 @@
+# Register a new user
+
 Within this page are all the requests you need to create a new user for BiT User Control.
 
-### Register a new user
-
-#### Request
+## Request
 
 Below is the minimum required to register a user. Additional information fields may be added and will be referenced.
 
@@ -15,71 +15,49 @@ POST -> /usercontrol
 }
 ```
 
-#### Response
+### Error Responses codes
 
-The following responses are valid:
+#### 400
 
-##### Error states
+- missing required fields
+
+#### 401
+
+- passwords do not match; cannot continue
+- you already have federated authentication set up for BiT on this email address. To add a password please log in using your existing credentials
+
+#### 409
+
+- email is already taken
+
+#### 500
+
+- failed creating new user
+- failed writing new user to db
+- error sending email
+
+### Error Response Object
+
 ```
-Response code : 500
 {
-    success: false,
-    message: "invalid characters in account name",
-    stack: { an error stack }
- }
-```
-```
-Response code : 500
-{
-    success: false,
-    message: "Failed writing new user to db",
-    stack: { an error stack }
- }
-```
-```
-Response code : 500
-{
-    success: false,
-    message: "Failed creating new user",
-    stack: { an error stack }
-}
-```
-```
-Response code : 500
-{
-    success: false,
-    message: "Failed creating new user",
-    stack: { an error stack }
+   success: false,
+   message: 'message'
 }
 ```
 
-```
-Response code : 409
-{
-    success: false,
-    message: "email is already taken",
-    stack: null
-}
-```
 
-```
-Response code : 401
-{
-    success: false,
-    message: "You already have federated authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
-}
-```
-
-##### Success
+### Success
 
 ```
 Response code : 200
 {
    success: true,
-   message: "User is now logged in",
+   message: "user is now logged in",
    user: { the user object },
    token: a string token to use in auth headers,
-   roles: [roles set up for this user]
+   roles: [roles set up for this user],
+   auth: whether this user has facebook, twitter and or password authentication,
+   timeout: how long this authentication will last for, in ms
 }
 ```
 
