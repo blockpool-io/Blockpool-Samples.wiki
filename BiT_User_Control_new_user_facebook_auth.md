@@ -36,6 +36,15 @@ POST -> /usercontrol/facebook
 - an error occured
 - failed creating new user
 
+### Error Response Object
+
+```
+{
+   success: false,
+   message: 'message'
+}
+```
+
 
 ### Success
 
