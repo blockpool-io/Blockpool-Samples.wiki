@@ -6,7 +6,7 @@ All API secured endpoints require the following header field to be set:
 
 APIKeys are maintained via log in to myBlockpool and you will need to contact Blockpool to enable APIs for your user.
 
-### Error Responses codes
+### Error Response Codes
 
 #### 401
 
