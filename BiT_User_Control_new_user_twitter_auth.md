@@ -1,16 +1,10 @@
-# Allowing a user to register using Twitter for their Authentication
+# Register a new user with Twitter authentication
 
 Your UI should offer the choice of registering both with email address and password, or email address and Twitter Login.
 
 We specifically use the email address a user provides to automatically link together disparate federated log ins, and we do not collect email addresses from any federated log in provider, so it is important to allow the user to provide whatever email address they provide. Pre-filling the form with an email address your system is aware of is acceptable but it is always recommended to highlight the option to change this for BiT registration.
 
-If a user has already registered with the email address they provide then the system will refuse the registration request and prompt for the already extant authentication. You should also offer a "remind me" method to send a prompt email to the registered address with details of their existing authentication settings.
-
-## Brand new user path
-
-### Set up registration request
-
-#### Request
+## Request
 
 ```
 POST -> /usercontrol/twitter
@@ -18,94 +12,29 @@ POST -> /usercontrol/twitter
   "email": "user's email address"
 }
 ```
+### Error Responses codes
 
-```
-Response code : 201
-{
-  "success": true,
-  message: "User created. Email sent to user for confirmation"
-}
-```
+#### 400
 
-#### Response
+- you must provide an email address
+- the system could not complete your request
 
-The following responses are valid:
+#### 401
 
-###### Error states
+- You already have password authentication set up for BiT on this email address. To add a password please log in using your existing credentials
+- You already have federated authentication set up for BiT on this email address. To add a twitter account please log in using your existing credentials
 
-```
-Response code : 500
-{
-  success: false,
-  message: "Failed creating new user",
-  stack: err
-}
-```
+#### 409
 
-```
-Response code : 500
-{
-  success: false,
-  message: "Error redirecting to Twitter",
-  stack: err
-}
-```
+- email is already taken
 
-```
-Response code : 500
-{
-  success: false,
-  message: "An error occurred",
-  stack: err
-}
-```
+#### 500
 
-```
-Response code : 400
-{
-  success: false,
-  message: "the system could not complete your request",
-  stack: err
-}
-```
+- Failed creating new user
+- Error redirecting to Twitter
+- an error occured
 
-```
-Response code : 409
-{
-    success: false,
-    message: "email already taken",
-    stack: null
- }
-```
-
-```
-Response code : 400
-{
-    success: false,
-    message: "you must provide an email address",
-    stack: null
- }
-```
-
-```
-Response code : 401
-{
-    success: false,
-            message: "You already have password authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
- }
-```
-
-```
-Response code : 401
-{
-    success: false,
-            message: "You already have federated authentication set up for BiT on this email address. To add a password please log in using your existing credentials."
- }
-```
-
-This _401_ will be returned if the user already has a BiT account set up with facebook authentication. It contains location information (in both a headers['location'] and in the location property on the response) which you can use to redirect to if you want to seamlessly log the user in.
-
-###### Success states
+### Success
 
 ```
 Response code : 200
