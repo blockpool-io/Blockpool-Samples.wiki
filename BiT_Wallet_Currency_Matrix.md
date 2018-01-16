@@ -7,3 +7,7 @@ Below is a matrix of the currencies within BiT and the elements each currency cu
 | BTC       | v0.1        | v0.1               | v0.1                                 | v0.1                     |
 | LTC       | v0.1        | v0.1               | v0.1                                 | v0.1                     |
 | DASH      | v0.1        | v0.1               | v0.1                                 | v0.1                     |
+
+You can query BiT by calling the following Url:
+
+htttps://bit.blockpool.io/wallet/utilites/supportedcoins
