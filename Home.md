@@ -35,9 +35,6 @@ BiT Locations ties geo location together with the blockchain. To read more [plea
 
 BiT Rewards allows rewards to be earned via social media interactions. To read more [please click here...](BiT_Rewards)
 
-[please click here...](BiT_Organisations)
-
-
 
 ## Example flows
 
