@@ -10,6 +10,8 @@ All urls below are for our test system.
 
 ### Creating a new user that is associated with your application
 
+*grant required 'authenticate'*
+
 ```
 POST -> https://test.bit.blockpool.io/organisations/users
 
@@ -33,6 +35,8 @@ Response body will be:
 You will need to store the bitid as it is necessary for all future communications.
 
 ### Getting user details
+
+*grant required 'authenticate'*
 
 ```
 GET -> https://test.bit.blockpool.io/organisations/users/:bitid
@@ -66,3 +70,29 @@ Reponse is:
   ]
 }
 ```
+
+## Wallet management
+
+*grant required 'thirdPartySiloImplicit'*
+
+```
+POST -> https://test.bit.blockpool.io/organisations/wallets/:ticker
+
+{
+  bitid: 'the user id collected by the call above',
+  silolabel: 'a label for the silo you are creating. This should be standard for ALL silos your system creates'
+}
+```
+
+the /:ticker is the three letter currency code for the wallet you wish to create.
+
+This call will create a new wallet (if one does not already exist for that user, currency and silolabel) and return the id for your records:
+
+```
+{
+  success : true,
+  walletId : 'the unique id for this wallet'
+}
+```
+
+You must store that wallet id, associated with the bitid and ticker, as you will need all three to interact further with the wallet.
