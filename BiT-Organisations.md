@@ -2,7 +2,7 @@ This is a suite of endpoints designed to allow an organisation to take advantage
 
 Every endpoint is secured by two stage api keys. You must use your publicapikey and a hashed version of your private api phrase, with every request. The private phrase must be kept secret; this api is not suitable for single page applications as that would force you to store your private phrase in publicly accessible javascript files.
 
-Here are instructions for building the header for all your requests.
+[Here are instructions for building the header for all your requests.](BiT_Organisation_two_factor_secured)
 
 All urls below are for our test system.
 
