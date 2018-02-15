@@ -19,4 +19,4 @@ bcrypt.genSalt(10, (err, salt) => {
   }
 ```
 
-The key, after hashing, should be passed in the request header with the key "apihashedkey".
+The private key, after hashing, should be passed in the request header with the key "apihashedkey".
