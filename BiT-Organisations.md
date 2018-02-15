@@ -91,7 +91,7 @@ This call will create a new wallet (if one does not already exist for that user,
 ```
 {
   success : true,
-  walletId : 'the unique id for this wallet'
+  walletid : 'the unique id for this wallet'
 }
 ```
 
