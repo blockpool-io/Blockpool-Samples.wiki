@@ -1,6 +1,3 @@
-
-## User Management
-
 ### Creating a new user that is associated with your application
 
 *grant required 'authenticate'*
