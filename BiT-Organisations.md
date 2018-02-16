@@ -6,7 +6,7 @@ Every endpoint is secured by two stage api keys. You must use your publicapikey 
 
 All urls within this documentation are for our test system.
 
-[User Management](BiT_Organisation_user_management)
+[User Management](User-Management)
 
 [Wallet Management](BiT_Organisation_wallet_management)
 
