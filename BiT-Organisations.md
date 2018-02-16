@@ -10,4 +10,4 @@ All urls within this documentation are for our test system.
 
 [Wallet Management](BiT_Organisation_wallet_management)
 
-[Transactions](BiT_Organisation_transactions)
+[Transactions](Transactions)
